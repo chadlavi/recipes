@@ -1,3 +1,7 @@
+# Sohla's Peanut butter blossom cookies
+
+Makes 36 cookies. A holiday classic slightly elevated. 
+
 Don't overbake! Once the cookies puff and crack, they are done. They won't brown much on top, only a touch on the bottom, and will be quite soft out of the oven.
 
 ## Ingredients
